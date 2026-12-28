@@ -11,7 +11,10 @@
   <title>Service To Security | Medicare &amp; Retirement Planning</title>
   <meta name="description" content="Mike Thomas helps Missouri veterans, retirees, and families with Medicare, retirement income, life insurance, and long-term care. Free consultation." />
   <meta name="author" content="Mike Thomas, Service To Security" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="theme-color" content="#2563eb" />
   <link rel="canonical" href="https://servicetosecurity.com/" />
+  <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
 
   <!-- Open Graph (Facebook, LinkedIn) -->
   <meta property="og:type" content="website" />
@@ -44,49 +47,82 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "InsuranceAgency",
-    "name": "Service To Security",
-    "description": "Medicare and retirement planning for Missouri veterans, retirees, and families.",
-    "url": "https://servicetosecurity.com/",
-    "telephone": "816-248-1100",
-    "email": "mthomas@krs.insure",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "1039 Oklahoma Ave",
-      "addressLocality": "Trenton",
-      "addressRegion": "MO",
-      "postalCode": "64683",
-      "addressCountry": "US"
-    },
-    "openingHoursSpecification": [
+    "@graph": [
       {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-        "opens": "09:00",
-        "closes": "17:00"
+        "@type": "InsuranceAgency",
+        "@id": "https://servicetosecurity.com/#business",
+        "name": "Service To Security",
+        "alternateName": "Service to Security, Mike Thomas",
+        "slogan": "Your Future. My Mission.",
+        "description": "Veteran-led Medicare and retirement planning practice in Trenton, Missouri. Mike Thomas helps Missouri veterans, retirees, and families with Medicare, retirement income, life insurance, and long-term care.",
+        "url": "https://servicetosecurity.com/",
+        "logo": "https://servicetosecurity.com/og-image.png",
+        "image": "https://servicetosecurity.com/og-image.png",
+        "telephone": "+1-816-248-1100",
+        "email": "mthomas@krs.insure",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "1039 Oklahoma Ave",
+          "addressLocality": "Trenton",
+          "addressRegion": "MO",
+          "postalCode": "64683",
+          "addressCountry": "US"
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+            "opens": "09:00",
+            "closes": "17:00"
+          }
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "telephone": "+1-816-248-1100",
+          "email": "mthomas@krs.insure",
+          "areaServed": "US-MO",
+          "availableLanguage": "English"
+        },
+        "founder": { "@id": "https://servicetosecurity.com/#mike-thomas" },
+        "sameAs": [
+          "https://www.facebook.com/michael.thomas.10485546"
+        ],
+        "areaServed": [
+          { "@type": "City", "name": "Trenton, Missouri" },
+          { "@type": "State", "name": "Missouri" }
+        ],
+        "knowsAbout": [
+          "Medicare",
+          "Medicare Advantage",
+          "Medigap",
+          "Medicare Part D",
+          "Retirement Planning",
+          "Social Security",
+          "Life Insurance",
+          "Long-Term Care",
+          "Annuities",
+          "Estate Planning"
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://servicetosecurity.com/#mike-thomas",
+        "name": "Mike Thomas",
+        "alternateName": "Michael Thomas",
+        "jobTitle": "Founder",
+        "image": "https://servicetosecurity.com/images/mike-thomas.webp",
+        "url": "https://servicetosecurity.com/about/team/",
+        "worksFor": { "@id": "https://servicetosecurity.com/#business" }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://servicetosecurity.com/#website",
+        "url": "https://servicetosecurity.com/",
+        "name": "Service To Security",
+        "publisher": { "@id": "https://servicetosecurity.com/#business" },
+        "inLanguage": "en-US"
       }
-    ],
-    "founder": {
-      "@type": "Person",
-      "name": "Michael Thomas"
-    },
-    "sameAs": [
-      "https://www.facebook.com/michael.thomas.10485546"
-    ],
-    "areaServed": {
-      "@type": "State",
-      "name": "Missouri"
-    },
-    "knowsAbout": [
-      "Medicare",
-      "Medicare Advantage",
-      "Medigap",
-      "Retirement Planning",
-      "Social Security",
-      "Life Insurance",
-      "Long-Term Care",
-      "Annuities",
-      "Estate Planning"
     ]
   }
   </script>
