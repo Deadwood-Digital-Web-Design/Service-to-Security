@@ -54,7 +54,7 @@ const Navbar = () => {
 
   return (
     <nav className="w-full bg-red-500 shadow-lg">
-      <div className="mx-auto max-w-7xl px-4">
+      <div className="w-full px-4 sm:px-8 xl:px-16">
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
           <div className="flex-shrink-0">
