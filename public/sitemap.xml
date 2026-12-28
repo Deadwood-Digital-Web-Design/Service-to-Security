@@ -1,156 +1,111 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-  <!-- Home -->
   <url>
     <loc>https://servicetosecurity.com/</loc>
-    <priority>1.0</priority>
-    <changefreq>weekly</changefreq>
-  </url>
-
-  <!-- About -->
-  <url>
-    <loc>https://servicetosecurity.com/about/our-story</loc>
-    <priority>0.8</priority>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
-    <loc>https://servicetosecurity.com/about/our-mission</loc>
-    <priority>0.8</priority>
-    <changefreq>monthly</changefreq>
+    <loc>https://servicetosecurity.com/about/our-story/</loc>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
-    <loc>https://servicetosecurity.com/about/team</loc>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
+    <loc>https://servicetosecurity.com/about/our-mission/</loc>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
-    <loc>https://servicetosecurity.com/about/why-choose-us</loc>
-    <priority>0.8</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-
-  <!-- Medicare -->
-  <url>
-    <loc>https://servicetosecurity.com/medicare/basics</loc>
-    <priority>0.9</priority>
-    <changefreq>monthly</changefreq>
+    <loc>https://servicetosecurity.com/about/team/</loc>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
-    <loc>https://servicetosecurity.com/medicare/advantage</loc>
-    <priority>0.9</priority>
-    <changefreq>monthly</changefreq>
+    <loc>https://servicetosecurity.com/about/why-choose-us/</loc>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
-    <loc>https://servicetosecurity.com/medicare/supplement</loc>
-    <priority>0.9</priority>
-    <changefreq>monthly</changefreq>
+    <loc>https://servicetosecurity.com/medicare/basics/</loc>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
-    <loc>https://servicetosecurity.com/medicare/part-d</loc>
-    <priority>0.8</priority>
-    <changefreq>monthly</changefreq>
+    <loc>https://servicetosecurity.com/medicare/advantage/</loc>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
-    <loc>https://servicetosecurity.com/medicare/enrollment</loc>
-    <priority>0.9</priority>
-    <changefreq>monthly</changefreq>
+    <loc>https://servicetosecurity.com/medicare/supplement/</loc>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
-    <loc>https://servicetosecurity.com/medicare/faqs</loc>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-
-  <!-- Retirement -->
-  <url>
-    <loc>https://servicetosecurity.com/retirement/income</loc>
-    <priority>0.9</priority>
-    <changefreq>monthly</changefreq>
+    <loc>https://servicetosecurity.com/medicare/part-d/</loc>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
-    <loc>https://servicetosecurity.com/retirement/social-security</loc>
-    <priority>0.9</priority>
-    <changefreq>monthly</changefreq>
+    <loc>https://servicetosecurity.com/medicare/enrollment/</loc>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
-    <loc>https://servicetosecurity.com/retirement/long-term-care</loc>
-    <priority>0.8</priority>
-    <changefreq>monthly</changefreq>
+    <loc>https://servicetosecurity.com/medicare/faqs/</loc>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
-    <loc>https://servicetosecurity.com/retirement/annuities</loc>
-    <priority>0.8</priority>
-    <changefreq>monthly</changefreq>
+    <loc>https://servicetosecurity.com/retirement/income/</loc>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
-    <loc>https://servicetosecurity.com/retirement/asset-protection</loc>
-    <priority>0.8</priority>
-    <changefreq>monthly</changefreq>
+    <loc>https://servicetosecurity.com/retirement/social-security/</loc>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
-    <loc>https://servicetosecurity.com/retirement/life-insurance</loc>
-    <priority>0.8</priority>
-    <changefreq>monthly</changefreq>
+    <loc>https://servicetosecurity.com/retirement/long-term-care/</loc>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
-    <loc>https://servicetosecurity.com/retirement/estate-planning</loc>
-    <priority>0.8</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-
-  <!-- Resources -->
-  <url>
-    <loc>https://servicetosecurity.com/resources/information</loc>
-    <priority>0.8</priority>
-    <changefreq>weekly</changefreq>
+    <loc>https://servicetosecurity.com/retirement/annuities/</loc>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
-    <loc>https://servicetosecurity.com/resources/checklist</loc>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
+    <loc>https://servicetosecurity.com/retirement/asset-protection/</loc>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
-    <loc>https://servicetosecurity.com/resources/guides</loc>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
+    <loc>https://servicetosecurity.com/retirement/life-insurance/</loc>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
-    <loc>https://servicetosecurity.com/resources/faq</loc>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
+    <loc>https://servicetosecurity.com/retirement/estate-planning/</loc>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
-    <loc>https://servicetosecurity.com/resources/medicare-guide</loc>
-    <priority>0.8</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-
-  <!-- Contact -->
-  <url>
-    <loc>https://servicetosecurity.com/contact</loc>
-    <priority>0.9</priority>
-    <changefreq>monthly</changefreq>
+    <loc>https://servicetosecurity.com/resources/information/</loc>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
-    <loc>https://servicetosecurity.com/contact/consultation</loc>
-    <priority>0.9</priority>
-    <changefreq>monthly</changefreq>
+    <loc>https://servicetosecurity.com/resources/checklist/</loc>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
-    <loc>https://servicetosecurity.com/contact/schedule</loc>
-    <priority>0.8</priority>
-    <changefreq>monthly</changefreq>
+    <loc>https://servicetosecurity.com/resources/guides/</loc>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
-    <loc>https://servicetosecurity.com/contact/us</loc>
-    <priority>0.8</priority>
-    <changefreq>monthly</changefreq>
+    <loc>https://servicetosecurity.com/resources/faq/</loc>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
-    <loc>https://servicetosecurity.com/contact/locations</loc>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
+    <loc>https://servicetosecurity.com/resources/medicare-guide/</loc>
+    <lastmod>2026-12-27</lastmod>
   </url>
-
+  <url>
+    <loc>https://servicetosecurity.com/contact/schedule/</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://servicetosecurity.com/contact/</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://servicetosecurity.com/contact/consultation/</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://servicetosecurity.com/contact/locations/</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
 </urlset>
